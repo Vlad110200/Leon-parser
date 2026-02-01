@@ -19,7 +19,7 @@ public class EventService {
     }
 
     public CompletableFuture<List<EventDto>> getEventsForLeague(long leagueId) {
-        String url = "https://leon.bet/api-2/betline/events/all?league_id=" + leagueId + "&ctag=en-US&flags=urlv2";
+        String url = "https://leon.bet/api-2/betline/events/all?league_id=" + leagueId + "&ctag=en-US&hideClosed=true&flags=urlv2";
 
         return httpService.get(url)
                 .thenApply(json -> {
