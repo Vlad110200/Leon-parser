@@ -24,7 +24,7 @@ public class SportServiceTest {
     @Test
     void shouldFilterLeagueByTopWeight() {
         String fakeJson = """
-                [
+            [
                 {
                     "name": "Soccer",
                     "family": "Soccer",
@@ -32,7 +32,7 @@ public class SportServiceTest {
                         {
                             "leagues": [
                                 { "id": 1, "name": "Premier League", "top": true, "weight": 500, "prematch": 10 },
-                                { "id": 2, "name": "Backyard Football", "top": false, "weight": 100, "prematch": 5 }
+                                { "id": 2, "name": "Backyard Football", "top": false, "weight": 1900, "prematch": 5 }
                             ]
                         }
                     ]
