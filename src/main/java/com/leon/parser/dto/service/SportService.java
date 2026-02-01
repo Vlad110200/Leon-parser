@@ -49,7 +49,7 @@ public class SportService {
                                     boolean hasMatches = league.getPrematch() > 0;
                                     boolean isTop = league.isTop();
                                     boolean hasTopOrder = league.getTopOrder() > 0;
-                                    boolean isHighWeight = league.getWeight() > 1000;
+                                    boolean isHighWeight = league.getWeight() > 1990;
                                     if(hasMatches && (isTop || hasTopOrder || isHighWeight)) {
                                         league.setSportName(sport.getName());
                                         topLeagues.add(league);
