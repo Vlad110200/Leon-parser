@@ -1,4 +1,4 @@
-package com.leon.parser.dto.util;
+package com.leon.parser.dto;
 
 import com.leon.parser.dto.event.EventDto;
 import com.leon.parser.dto.market.EventMarketsResponse;
