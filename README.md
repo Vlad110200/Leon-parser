@@ -16,7 +16,7 @@ A console-based Java application designed to fetch betting data from the Leonbet
     * Retrieves the full sport tree structure.
     * Implements custom business logic to identify "Top Leagues":
         * **Official Top:** flagged as `top=true` or `topOrder > 0`.
-        * **High Priority:** filtered by `weight > 1000` (allows capturing major leagues like NHL/NBA that might not have the "top" flag).
+        * **High Priority:** filtered by `weight > 1990` (allows capturing major leagues like NHL/NBA that might not have the "top" flag).
 2.  **Event Parsing:**
     * Fetches matches for the selected leagues.
     * Sorts events chronologically by kickoff time.
